@@ -4,9 +4,9 @@ O Gerenciador de Startups é um sistema feito para oferecer mais facilidade de g
 
 ## Equipe e suas responsabilidades 
 * Carlos Eduardo de Almeida Coutinho
-  -Projeção da API utilizando C# com .NET
-  -Implementação da APi
-  -Documentação do Projeto
+  *Projeção da API utilizando C# com .NET
+  *Implementação da APi
+  *Documentação do Projeto
 
 * Luis Eduardo Martins Barbosa
   -Projeção do Banco de Dados utilizando o MySQL.
