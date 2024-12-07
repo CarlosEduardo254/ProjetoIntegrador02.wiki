@@ -1,4 +1,10 @@
-## Enzo, Pedro e Victor
+## Enzo
+- Desenvolvimento Front-End
+
+## Pedro Henrique 
+- Desenvolvimento Front-End
+
+## Victor
 - Desenvolvimento Front-End
 
 ## Luis Eduardo
