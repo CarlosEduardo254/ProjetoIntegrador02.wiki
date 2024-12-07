@@ -11,22 +11,22 @@ O sistema é dividido em duas camadas principais:
 >* Rotas e navegação.
 
 1.2. Back-end:
-- Tecnologias: C#, .NET Framework, Swagger.
-Responsabilidades:
-- Exposição de APIs RESTful para o Front-end.
-- Implementação da lógica de negócios.
-- Conexão com o banco de dados.
-- Autenticação e autorização.
-- Documentação da API usando Swagger.
+* Tecnologias: C#, .NET Framework, Swagger.
+* Responsabilidades:
+>* Exposição de APIs RESTful para o Front-end.
+>* Implementação da lógica de negócios.
+>* Conexão com o banco de dados.
+>* Autenticação e autorização.
+>* Documentação da API usando Swagger.
 
 1.3. Banco de Dados:
-- Modelo: Relacional utilizando o MySQL.
-Responsabilidades:
-- Persistência dos dados relacionados à gestão da startup, como usuários, startups, projetos, etc.
+* Modelo: Relacional utilizando o MySQL.
+* Responsabilidades:
+>* Persistência dos dados relacionados à gestão da startup, como usuários, startups, projetos, etc.
 
 1.4. Comunicação entre camadas:
-- Protocolo: HTTP/HTTPS.
-- Formato: JSON.
+* Protocolo: HTTP/HTTPS.
+* Formato: JSON.
 
 ## Diagrama de Classes:
 ![Diagrama de Classes (1)](https://github.com/user-attachments/assets/1d1d7757-3ba1-4167-95da-9c757b55fa53)
