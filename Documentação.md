@@ -5,10 +5,10 @@ O sistema é dividido em duas camadas principais:
 1.1. Front-end:
 * Tecnologias: HTML, CSS, JavaScript, Bootstrap.
 * Responsabilidades:
-*> Interface de usuário responsiva e interativa.
-*> Consumo das APIs REST fornecidas pelo Back-end.
-*> Gerenciamento de estado local e global.
-*> Rotas e navegação.
+* > Interface de usuário responsiva e interativa.
+* > Consumo das APIs REST fornecidas pelo Back-end.
+> * Gerenciamento de estado local e global.
+>* Rotas e navegação.
 
 1.2. Back-end:
 - Tecnologias: C#, .NET Framework, Swagger.
