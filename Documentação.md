@@ -36,3 +36,12 @@ Responsabilidades:
 
 ## Diagrama de Classes:
 ![Diagrama de Classes (1)](https://github.com/user-attachments/assets/1d1d7757-3ba1-4167-95da-9c757b55fa53)
+
+## Equipe
+* Carlos Eduardo de Almeida Coutinho
+* Luis Eduardo Martins
+* Victor Lopes Mendes
+* Francisco Enzo Sousa Oliveira
+* Pedro Henrique Macedo Cruz
+* Antonio Emerson Gomes Camelo
+ 
