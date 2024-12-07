@@ -4,23 +4,18 @@ O Gerenciador de Startups é um sistema feito para oferecer mais facilidade de g
 
 ## Equipe e suas responsabilidades 
 * Carlos Eduardo de Almeida Coutinho
-  *Projeção da API utilizando C# com .NET
-  *Implementação da APi
-  *Documentação do Projeto
-
-* Luis Eduardo Martins Barbosa
-  -Projeção do Banco de Dados utilizando o MySQL.
-  -Implementação do Banco de Dados.
-  -Documentação do Projeto.
-
+- Projeção da API utilizando C# com .NET
+- Implementação da APi
+- Documentação do Projeto
+* Luis Eduardo Martins
+- Projeção do Banco de Dados utilizando o MySQL.
+- Implementação do Banco de Dados.
+- Documentação do Projeto.
+* Pedro Henrique Macedo
+- Desenvolvimento Front-End
 * Victor Lopes Mendes
-  -Desenvolvimento Front-End.
-
+- Desenvolvimento Front-End
 * Francisco Enzo Sousa Oliveira
-  -Desenvolvimento Front-End.
-
-* Pedro Henrique Macedo Cruz
-  -Desenvolvimento Front-End.
-
+- Desenvolvimento Front-End
 * Antonio Emerson Gomes Camelo
-  -Documentação do Projeto.
+- Documentação do Projeto
