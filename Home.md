@@ -3,7 +3,7 @@ O Gerenciador de Startups é um sistema feito para oferecer mais facilidade de g
 # Tabela de Conteúdo 
 
 ## Equipe e suas responsabilidades 
-** Carlos Eduardo de Almeida Coutinho
+*** Carlos Eduardo de Almeida Coutinho
 - Projeção da API utilizando C# com .NET
 - Implementação da APi
 - Documentação do Projeto
