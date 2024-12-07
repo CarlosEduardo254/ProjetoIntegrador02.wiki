@@ -1,18 +1,24 @@
-## Enzo
+### Enzo
 - Desenvolvimento Front-End
 
-## Pedro Henrique 
+### Pedro Henrique 
 - Desenvolvimento Front-End
 
-## Victor
+### Victor
 - Desenvolvimento Front-End
 
-## Luis Eduardo
+### Luis Eduardo
 - Projeção do Banco de Dados utilizando o MySQL.
 - Implementação do Banco de Dados.
 - Documentação do Projeto.
 
-## Carlos Eduardo
+### Carlos Eduardo
 - Projeção da API utilizando C# com .NET
 - Implementação da APi
 - Documentação do Projeto
+
+# CLIENTES
+Pessoas que querem criar uma Startup, integrantes de uma Startup e coordenadores de Startups.
+
+# USUÁRIOS
+Coordenadores responsáveis por ajudar Startups, membros ativos e/ou participantes de Startups e pessoas que eventualmente queiram se juntar a alguma Startup/ começar uma Startup.
