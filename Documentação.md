@@ -9,6 +9,7 @@ Responsabilidades:
 - Consumo das APIs REST fornecidas pelo Back-end.
 - Gerenciamento de estado local e global.
 - Rotas e navegação.
+
 1.2. Back-end:
 - Tecnologias: C#, .NET Framework, Swagger.
 Responsabilidades:
@@ -17,10 +18,12 @@ Responsabilidades:
 - Conexão com o banco de dados.
 - Autenticação e autorização.
 - Documentação da API usando Swagger.
+
 1.3. Banco de Dados:
 - Modelo: Relacional utilizando o MySQL.
 Responsabilidades:
 - Persistência dos dados relacionados à gestão da startup, como usuários, startups, projetos, etc.
+
 1.4. Comunicação entre camadas:
 - Protocolo: HTTP/HTTPS.
 - Formato: JSON.
