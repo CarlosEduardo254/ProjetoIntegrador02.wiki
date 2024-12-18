@@ -1,3 +1,4 @@
 # Glossário do projeto
 
-![image](https://github.com/user-attachments/assets/2031ed01-72ad-4219-adb3-90d741286a79)
+![image](https://github.com/user-attachments/assets/7d5e4e43-23ce-4bcb-86fd-8ae888fba194)
+
