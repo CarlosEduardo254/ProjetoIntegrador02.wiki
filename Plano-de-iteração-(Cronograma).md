@@ -8,11 +8,11 @@ Cronograma com atividades atribuídas a cada integrante e seus prazos propostos.
 - Criação do repositório no GitHub.
 - Criação do cronograma com atividades atribuídas para cada integrante e seus respectivos prazos propostos.
 
-# Luis Eduardo Martins Barbosa
+## Luis Eduardo Martins Barbosa
 - Criação do diagrama UML
 - Artefatos de arquitetura do Sistema
 
-# Francisco Enzo Sousa Oliveira
+## Francisco Enzo Sousa Oliveira
 - Protótipo das telas
 
 # Marco II
