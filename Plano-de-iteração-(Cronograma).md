@@ -20,4 +20,4 @@ Cronograma com atividades atribuídas a cada integrante e seus prazos propostos.
 - Implementação do Back-End
 
 ## Victor Lopes e Pedro Henrique Macedo
--Implementação do Front-end
+- Implementação do Front-end
