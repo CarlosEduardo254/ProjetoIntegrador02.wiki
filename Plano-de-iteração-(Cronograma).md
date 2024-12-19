@@ -4,7 +4,7 @@
 Cronograma com atividades atribuídas a cada integrante e seus prazos propostos.
 
 # Marco I
-- Escolha do coordenador e conversas para chegar ao tema do projeto
+- Escolha do coordenador e conversas para chegar ao tema do projeto.
 - Criação do repositório no GitHub.
 - Criação do cronograma com atividades atribuídas para cada integrante e seus respectivos prazos propostos.
 
@@ -15,9 +15,18 @@ Cronograma com atividades atribuídas a cada integrante e seus prazos propostos.
 ## Francisco Enzo Sousa Oliveira
 - Protótipo das telas
 
+## Antonio Emerson Gomes Camelo
+- Apresentação dos Artefatos de arquitetura do Sistema
+
 # Marco II
-## Carlos Eduardo de Almeida Coutinho e Antonio Emerson Gomes Camelo
+## Carlos Eduardo de Almeida Coutinho
 - Implementação do Back-End
+
+## Antonio Emerson Gomes Camelo
+- Ajuda na Implementação do Back-End
+
+## Luis Eduardo Martins Barbosa
+- Implementação do Banco de Dados
 
 ## Victor Lopes e Pedro Henrique Macedo
 - Implementação do Front-end
