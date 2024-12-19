@@ -19,7 +19,7 @@
 - Documentação do Projeto.
 
 ### Emerson Gomes
-- Apresentação dos Artefatos do Sistema e ajuda na documentação.
+- Apresentação dos Artefatos do Sistema, ajuda na documentação e ajuda na implementação da APi.
 
 # CLIENTES
 Pessoas que querem criar uma Startup, integrantes de uma Startup e coordenadores de Startups.
