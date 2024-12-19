@@ -90,3 +90,10 @@ O sistema pode gerar um relatório com análises de todos os novos integrantes e
 1. O Líder informa nome do Membro e o tipo de membro
 1. O Líder informa para que time ele vai ser realocado
 1. Sistema registra o seu novo Tipo de Membro
+
+# Diagramas de caso de uso
+## Criação de conta
+![image](https://github.com/user-attachments/assets/69a9bea1-6103-4c49-b84d-d910d4286d90)
+
+## Login 
+![image](https://github.com/user-attachments/assets/5cf76e83-98dd-4134-a360-39013f04844c)
