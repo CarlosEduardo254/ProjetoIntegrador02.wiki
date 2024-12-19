@@ -10,15 +10,16 @@
 ### Luis Eduardo
 - Projeção do Banco de Dados utilizando o MySQL.
 - Implementação do Banco de Dados.
+- Criação do Diagrama de Classes
 - Documentação do Projeto.
 
 ### Carlos Eduardo
 - Projeção da API utilizando C# com .NET
-- Implementação da APi
-- Documentação do Projeto
+- Implementação da APi.
+- Documentação do Projeto.
 
 ### Emerson Gomes
-- Apresentação dos Artefatos do Sistema e ajuda na documentação
+- Apresentação dos Artefatos do Sistema e ajuda na documentação.
 
 # CLIENTES
 Pessoas que querem criar uma Startup, integrantes de uma Startup e coordenadores de Startups.
