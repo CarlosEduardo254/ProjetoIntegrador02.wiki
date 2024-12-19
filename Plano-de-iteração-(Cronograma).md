@@ -4,6 +4,6 @@
 Cronograma com atividades atribuídas a cada integrante e seus prazos propostos.
 
 # Marco I
-** Escolha do coordenador e conversas para chegar ao tema do projeto
-** Criação do repositório no GitHub.
-** Criação do cronograma com atividades atribuídas para cada integrante e seus respectivos prazos propostos.
+## Escolha do coordenador e conversas para chegar ao tema do projeto
+## Criação do repositório no GitHub.
+## Criação do cronograma com atividades atribuídas para cada integrante e seus respectivos prazos propostos.
