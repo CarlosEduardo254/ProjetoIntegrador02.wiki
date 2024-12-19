@@ -61,8 +61,8 @@
 * ### Associação ao Usuário - CDU009
 Para que não aconteça de uma pessoa ser removida ou realocada sem um aviso prévio por um líder e essas requisições entrem na conta de outro usuário, o sistema faz uma associação entre o id do usuário e o usuário para evitar que esses erros aconteçam. 
 
-* ### Consultar Disponibilidade de um Livro - CDU010
-Caso um usuário queira saber quais livros estão disponíveis ou quando determinado livro vai chegar à biblioteca, ele pode consultar o sistema e marcar o livro como de seu interesse para que seja notificado quando o livro estiver disponível.
+* ### Consultar Disponibilidade de um Protótipo - CDU010
+Caso um coordenador queira saber quais protótipos estão disponíveis e de quais Startups são esses protótipos, ele pode consultar o sistema e verificar se as Startups tem alguma MVP.
 
 * ### Gerar Relatórios e Análises - CDU012
 O sistema pode gerar um relatório com análises de todos os novos integrantes e integrantes removidos, apresentando o nome, tipo de membro e nome contato desses usuários.
