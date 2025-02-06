@@ -11,4 +11,4 @@ O Gerenciador de Startups é um sistema feito para oferecer mais facilidade de g
 * Antonio Emerson Gomes Camelo
 
 ## Diagrama de Classes:
-![Diagrama sem nome drawio (1)](https://github.com/user-attachments/assets/dbffd27c-317c-410f-a010-f3dfa76c1397)
+![Diagrama sem nome drawio (2)](https://github.com/user-attachments/assets/3a1c949e-f8c3-49e6-aa05-c15917070d1a)
