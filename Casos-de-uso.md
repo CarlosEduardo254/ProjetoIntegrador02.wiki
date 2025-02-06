@@ -83,8 +83,9 @@ O sistema pode gerar um relatório com análises de todos os novos integrantes e
 1. Sistema exclui a conta do usuário.
 
 * ### Adicionar Membro - CDU007
-1. o Líder seleciona a opção "Adicionar Membro a Startup" na página de Startup.
-1. Sistema adiciona o membro a Startup.
+1. O Líder informa nome do Membro e o tipo de membro e a Startup que vai receber a adição
+1. O Sistema checa para ver se não há nada de errado
+1. Sistema registra o seu novo Membro
 
 * ### Realocar Membro - CDU008
 1. O Líder informa nome do Membro e o tipo de membro
@@ -93,7 +94,16 @@ O sistema pode gerar um relatório com análises de todos os novos integrantes e
 
 # Diagramas de caso de uso
 ## Criação de conta
-![image](https://github.com/user-attachments/assets/69a9bea1-6103-4c49-b84d-d910d4286d90)
+![WhatsApp Image 2025-02-06 at 14 30 22](https://github.com/user-attachments/assets/72772b1d-71d6-4252-9a27-e25ca9e6ee58)
 
 ## Login 
-![image](https://github.com/user-attachments/assets/5cf76e83-98dd-4134-a360-39013f04844c)
+![WhatsApp Image 2025-02-06 at 14 41 38](https://github.com/user-attachments/assets/06325da8-a706-4a65-acbe-2fd98002905e)
+
+## Excluir Conta
+![WhatsApp Image 2025-02-06 at 15 16 51](https://github.com/user-attachments/assets/a0010deb-495a-464a-8617-075333be6763)
+
+## Adicionar Membro
+![WhatsApp Image 2025-02-06 at 15 16 51 (1)](https://github.com/user-attachments/assets/03b1192d-80ed-4153-aa5a-49ade62b6b5f)
+
+## Realocar Membro
+![WhatsApp Image 2025-02-06 at 15 20 31](https://github.com/user-attachments/assets/d4d7f74b-fffe-4fa3-82a7-6049cd4ef9f1)
