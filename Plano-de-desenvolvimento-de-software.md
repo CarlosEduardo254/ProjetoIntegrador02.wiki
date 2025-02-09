@@ -13,7 +13,7 @@ Responsabilidades:
 
 2. Back-end:
 
-Tecnologias: C#, .NET Framework, Swagger.
+Tecnologias: C#, ASP.NET Core, Swagger.
 
 Responsabilidades:
 >* Exposição de APIs RESTful para o Front-end.
